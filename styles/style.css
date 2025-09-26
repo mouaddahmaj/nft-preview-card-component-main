@@ -1,0 +1,151 @@
+/* Importation des polices */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Young+Serif&display=swap');
+
+/* les couleurs */
+:root{
+    --blue-500: hsl(215, 51%, 70%);
+    --cyan-400: hsl(178, 100%, 50%);
+    --blue-950: hsl(217, 54%, 11%);
+    --blue-900: hsl(216, 50%, 16%);
+    --blue-800: hsl(215, 32%, 27%);
+    --white: hsl(0, 0%, 100%);
+}
+
+/* Reset de base */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: "Outfit", sans-serif;
+    background-color: var(--blue-900);
+    font-size: 18px;
+    color: var(--blue-500);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.6;
+    padding: 6rem;
+    /* height: 100vh; */
+
+}
+
+/* Carte principale */
+main.card{
+    padding: 1.5rem;
+    background-color: var(--blue-800);
+    max-width: 420px;
+    border-radius: 15px;
+    box-shadow: 0 25px 40px var(--blue-950);
+}
+
+/* Image */
+.card-image{
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    position: relative;
+
+}
+.card-image > img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    display: block;
+    margin-bottom: 1.5rem;
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+.card-image:hover .overlay{
+    display: flex;
+    background-color: rgba(0, 255, 247, 0.5);
+    border-radius: 10px;
+    cursor: pointer;
+}
+/* style de contenu   */
+.card-content h1{
+    color: var(--white);
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    cursor: pointer;
+}
+.card-content h1:hover{
+    color: var(--cyan-400);
+}
+.card-content>p{
+    margin-bottom: 1.5rem;
+    color: var(--blue-500);
+}
+.card-content .card-details{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+.card-content .card-details .price{
+    color: var(--cyan-400);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+.card-content .card-details .time{
+    display: flex;
+    align-items: center;
+}
+.card-content .card-details img{
+    margin-right: 0.5rem;
+}
+hr{
+    border: none;
+    height: 1px;
+    background-color: var(--blue-500);
+    margin-bottom: 1.5rem;
+}
+.card-content .creator{
+    display: flex;
+    align-items: center;
+    
+    
+}
+.card-content .creator .creator-avatar{
+    border:2px solid var(--white);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+
+.creator p span{
+    color: var(--white);
+    cursor: pointer;
+    font-weight: 600;
+}
+.creator p span:hover{
+    color: var(--cyan-400);
+}
+@media  (max-width: 450px){
+    body{
+        padding: 3rem 1rem;
+        font-size: 14px;
+    }
+    .card-content h1{
+        font-size: 1.6rem;
+    }
+    .card-content .card-details,hr{
+        margin-bottom: 1rem;
+    }
+    
+    
+}
